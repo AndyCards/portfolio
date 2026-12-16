@@ -1,0 +1,32 @@
+{
+  "index": {
+    "title": "Andy Cardoza",
+    "description": "Andy Cardoza — multi-modal designer working at the intersection of AI, UX and language.",
+    "htmlClass": "",
+    "path": "/"
+  },
+  "civio": {
+    "title": "Civio case study | Andy Cardoza",
+    "description": "Turning community ideas into socially funded solutions through a digital democracy framework.",
+    "htmlClass": "case civio-page",
+    "path": "/civio.html"
+  },
+  "fetchr": {
+    "title": "Fetchr case study | Andy Cardoza",
+    "description": "Reimagining personal shopping with AI — curating product discovery across platforms with conversational AI.",
+    "htmlClass": "case fetchr-page",
+    "path": "/fetchr.html"
+  },
+  "nestle": {
+    "title": "Nestlé Jamaica case study | Andy Cardoza",
+    "description": "Transforming retail stocking in Jamaica with a conversational WhatsApp ordering assistant.",
+    "htmlClass": "case nestle-page",
+    "path": "/nestle.html"
+  },
+  "travello": {
+    "title": "Travello case study | Andy Cardoza",
+    "description": "A conversational assistant to help you book tickets and track your train, all via WhatsApp.",
+    "htmlClass": "case travello-page",
+    "path": "/travello.html"
+  }
+}
